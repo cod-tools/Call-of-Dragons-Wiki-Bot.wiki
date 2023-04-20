@@ -1,0 +1,1 @@
+Learn how to contribute to the bot.
